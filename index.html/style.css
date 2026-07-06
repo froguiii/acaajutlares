@@ -1,0 +1,86 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* --- CONFIGURACIÓN GENERAL --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* --- ESTILOS DE TÍTULOS Y SUBTÍTULOS --- */
+
+/* Título principal en el Jumbotron */
+.main-title {
+    font-size: 3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Subtítulo del Jumbotron */
+.subtitle-custom {
+    font-size: 1.3rem;
+    font-weight: 300;
+    font-style: italic;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* Título de la sección de sucursales */
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #0d47a1; /* Azul marino */
+    text-transform: uppercase;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* Línea decorativa debajo del título de sección */
+.section-title::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 4px;
+    background-color: #ff6f00; /* Naranja/Dorado contrastante */
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Nombre de cada sucursal (Subtítulo en las tarjetas) */
+.branch-name {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1565c0;
+}
+
+/* --- COMPONENTE JUMBRON PERSONALIZADO --- */
+.jumbotron-custom {
+    min-height: 400px;
+    background: linear-gradient(rgba(13, 71, 161, 0.8), rgba(21, 101, 192, 0.8)), 
+                url('https://images.unsplash.com/photo-1551248429-4043bcdc74af?auto=format&fit=crop&w=1200&q=80') no-repeat center center;
+    background-size: cover;
+}
+
+/* --- ESTILIZACIÓN DE HIPERVÍNCULOS / BOTONES --- */
+.card-body .btn {
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+/* Efectos hover para interacción del usuario */
+.card-body .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
